@@ -1,5 +1,5 @@
-[aguslr/docker-atftpd][1]
-=========================
+[podapod/atftpd][1]
+===================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/atftpd)](https://hub.docker.com/r/aguslr/atftpd) [![image-size](https://img.shields.io/docker/image-size/aguslr/atftpd/latest)](https://hub.docker.com/r/aguslr/atftpd)
 
@@ -68,12 +68,12 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-atftpd.git
+       git clone https://github.com/podapod/atftpd.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-atftpd && docker-compose up --build -d
+       cd atftpd && docker-compose up --build -d
 
 
 References
@@ -85,7 +85,7 @@ References
 - [PXE (with grub2) — Linux Guide and Hints][12]
 
 
-[1]:  https://github.com/aguslr/docker-atftpd
+[1]:  https://github.com/podapod/atftpd
 [2]:  https://sourceforge.net/projects/atftp/
 [3]:  https://www.rfc-editor.org/rfc/rfc1350
 [4]:  https://www.rfc-editor.org/rfc/rfc2090
